@@ -17,7 +17,7 @@ const App = () => {
       </div>
     
 
-      <div className="container mx-auto px-8">
+      <div className="mx-auto w-full max-w-9xl px-6 md:px-10">
       <Navbar/>
       <Hero/>
       <About/>
